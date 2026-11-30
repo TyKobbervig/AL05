@@ -50,3 +50,15 @@ I tested:
 - Binary search found and missing cases
 - Input non-mutation
 - Shared record identity
+
+## Instructor Comments
+
+### Quality Work
+
+- Your insertion sort preserves the order of equal-age tickets, and your tests check stability and shared-record identity.
+- You separate the display and ID-search views and demonstrate why the search key matters.
+
+### Suggested Improvements
+
+- Import the local `search_support` module so the application and tests run from the submission folder.
+- Show useful ticket details, and clarify one-request versus reused-view costs, including storage and rebuilding after a rule change.
